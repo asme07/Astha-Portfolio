@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Astha Singh Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f3f4f6;
+            color:#333;
+            line-height:1.6;
+        }
+
+        header{
+            background:#111827;
+            color:white;
+            text-align:center;
+            padding:60px 20px;
+        }
+
+        header h1{
+            font-size:48px;
+            margin-bottom:10px;
+        }
+
+        header p{
+            font-size:20px;
+        }
+
+        nav{
+            background:#1f2937;
+            padding:15px;
+            text-align:center;
+            position:sticky;
+            top:0;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        nav a:hover{
+            color:#60a5fa;
+        }
+
+        section{
+            padding:60px 10%;
+        }
+
+        .card{
+            background:white;
+            padding:30px;
+            margin-bottom:25px;
+            border-radius:12px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            margin-bottom:20px;
+            color:#111827;
+            font-size:32px;
+        }
+
+        ul li{
+            margin-bottom:10px;
+        }
+
+        .project-title{
+            color:#2563eb;
+            margin-bottom:10px;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:12px 22px;
+            background:#2563eb;
+            color:white;
+            text-decoration:none;
+            border-radius:6px;
+            margin-top:15px;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#1d4ed8;
+        }
+
+        .skills-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+            gap:15px;
+        }
+
+        .skill-box{
+            background:#e5e7eb;
+            padding:15px;
+            border-radius:8px;
+            text-align:center;
+            font-weight:bold;
+        }
+
+        footer{
+            background:#111827;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        @media(max-width:768px){
+
+            header h1{
+                font-size:36px;
+            }
+
+            section{
+                padding:40px 5%;
+            }
+
+            nav a{
+                display:block;
+                margin:10px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Astha Singh</h1>
+        <p>B.Tech CSE Student | Python Developer | Web Developer</p>
+
+        <!-- Resume Download Button -->
+        <a href="Astha_Singh_Resume.pdf" download class="btn">
+            📄 Download Resume
+        </a>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About -->
+    <section id="about">
+        <div class="card">
+            <h2>About Me</h2>
+
+            <p>
+                Motivated Computer Science Engineering student with strong
+                foundations in Data Structures, Algorithms, DBMS,
+                Web Development, and Machine Learning.
+                Passionate about building real-world software solutions
+                and continuously learning modern technologies.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+
+        <h2>Technical Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-box">Python</div>
+            <div class="skill-box">Java</div>
+            <div class="skill-box">SQL</div>
+            <div class="skill-box">HTML</div>
+            <div class="skill-box">CSS</div>
+            <div class="skill-box">JavaScript</div>
+            <div class="skill-box">Flask</div>
+            <div class="skill-box">MySQL</div>
+            <div class="skill-box">SQLite</div>
+            <div class="skill-box">Machine Learning</div>
+            <div class="skill-box">Git & GitHub</div>
+            <div class="skill-box">Data Structures</div>
+
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+
+        <h2>Projects</h2>
+
+        <!-- Project 1 -->
+        <div class="card">
+
+            <h3 class="project-title">
+                Phishing URL Detection System
+            </h3>
+
+            <p>
+                Developed a machine learning-based web application
+                that detects phishing websites using URL-based features.
+                Implemented Random Forest classifier using
+                Python, Flask, and Scikit-learn.
+            </p>
+
+        </div>
+
+        <!-- Project 2 -->
+        <div class="card">
+
+            <h3 class="project-title">
+                Internship & Hackathon Finder
+            </h3>
+
+            <p>
+                Created a web platform for students to discover
+                internships, hackathons, and coding opportunities
+                using Flask, SQLite, HTML, and CSS.
+            </p>
+
+        </div>
+
+        <!-- Project 3 -->
+        <div class="card">
+
+            <h3 class="project-title">
+                Hospital Management System
+            </h3>
+
+            <p>
+                Built a desktop-based management system
+                for handling patient records, appointments,
+                doctor details, and billing using Python,
+                MySQL, and Tkinter.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+
+        <div class="card">
+
+            <h2>Contact Me</h2>
+
+            <p><strong>Email:</strong> aasuthakur2607@gmail.com</p>
+
+            <p><strong>GitHub:</strong> github.com/asme07</p>
+
+            <p><strong>LinkedIn:</strong> linkedin.com/in/asthasingh</p>
+
+            <a href="Astha_Singh_Resume.pdf" download class="btn">
+                📄 Download Resume
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 Astha Singh | Portfolio Website
+        </p>
+    </footer>
+
+</body>
+</html>
